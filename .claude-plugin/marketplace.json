@@ -1,0 +1,16 @@
+{
+  "name": "open-calls-plugins",
+  "owner": {
+    "name": "Open Calls"
+  },
+  "plugins": [
+    {
+      "name": "open-calls",
+      "source": "./",
+      "description": "Get information by phone through Open Calls, with your approval."
+    }
+  ],
+  "metadata": {
+    "description": "The Open Calls plugin for Claude Code."
+  }
+}

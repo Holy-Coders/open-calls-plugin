@@ -1,0 +1,12 @@
+{
+  "name": "open-calls",
+  "version": "1.0.0",
+  "description": "Make calls, get answers",
+  "author": {
+    "name": "Open Calls",
+    "url": "https://opencalls.dev"
+  },
+  "homepage": "https://opencalls.dev",
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://opencalls.dev/privacy"
+}
